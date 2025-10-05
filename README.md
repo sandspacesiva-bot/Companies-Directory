@@ -1,46 +1,73 @@
-# Getting Started with Create React App
+# Companies Directory - React Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple React JavaScript application that displays a directory of companies with filtering and pagination features.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Company List**: Display companies in a clean card layout
+- **Search**: Search companies by name, industry, location, or description
+- **Filtering**: Filter by industry, location, and company size
+- **Pagination**: Navigate through companies with pagination
+- **Responsive Design**: Works on desktop and mobile devices
+- **Bootstrap**: Responsive and clean UI components
 
-### `npm start`
+## Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- React 19.2.0
+- Bootstrap 5.3.3
+- React-Bootstrap 2.10.0
+- JavaScript (ES6+)
+- HTML5 & CSS3
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Project Structure
 
-### `npm test`
+```
+src/
+├── App.jsx              # Main application component
+├── CompanyCard.js       # Individual company card component
+├── Filter.js           # Filter controls component
+├── data/
+│   └── mockCompanies.js # Company data (12 companies)
+├── index.jsx           # Application entry point
+├── App.test.jsx        # Basic component test
+└── setupTests.js       # Test environment setup
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Getting Started
 
-### `npm run build`
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. Start the development server:
+   ```bash
+   npm start
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## How to Use
 
-### `npm run eject`
+1. **Search**: Use the search box to find companies by name, industry, location, or description
+2. **Filter**: Use the dropdown menus to filter by industry, location, or company size
+3. **Navigate**: Use pagination to browse through all companies
+4. **View Details**: Each company card shows key information including industry, location, size, and description
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## Sample Data
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The application includes 12 sample companies across various industries:
+- Technology
+- Energy
+- Healthcare
+- Finance
+- Education
+- Retail
+- Agriculture
+- Media
+- Logistics
+- Cybersecurity
+- Food & Beverage
+- Automotive
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+]
